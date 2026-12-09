@@ -1,4 +1,4 @@
-// Types derived from live GraphQL introspection of https://kong.yearn.farm/api/gql
+// Types derived from live GraphQL introspection of https://kong.yearn.fi/api/gql
 
 export type GqlVault = {
   chainId: number;

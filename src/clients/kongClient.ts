@@ -15,7 +15,7 @@ export class KongClient {
   private headers?: Record<string, string>;
 
   constructor(opts?: KongClientOptions) {
-    this.url = opts?.url ?? 'https://kong.yearn.farm/api/gql';
+    this.url = opts?.url ?? 'https://kong.yearn.fi/api/gql';
     this.headers = opts?.headers;
   }
 
