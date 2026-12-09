@@ -1,6 +1,6 @@
 # fapy-hook
 
-Yearn estimated APR webhook service. Receives signed batch webhooks from [Kong](https://kong.yearn.farm), computes forward APY for Curve/Convex and Velodrome/Aerodrome vaults, and returns labeled timeseries components Kong can store.
+Yearn estimated APR webhook service. Receives signed batch webhooks from [Kong](https://kong.yearn.fi), computes forward APY for Curve/Convex and Velodrome/Aerodrome vaults, and returns labeled timeseries components Kong can store.
 
 ## What it does
 
